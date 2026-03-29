@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Yahan hum default sans font ko Space Grotesk se overwrite kar rahe hain */
+@theme {
+  --font-sans: "Space Grotesk", sans-serif;
+}
